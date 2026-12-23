@@ -1,0 +1,9 @@
+project: savantenvs/uvm32
+target: host-fuzz
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/host-fuzz/testsuite
+cmds:
+  - cmd: /mayhem/host-fuzz
+    afl: true
+    timeout: 5
